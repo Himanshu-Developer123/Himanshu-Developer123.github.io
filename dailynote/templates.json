@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "tpl_daily_journal",
+      "kind": "template",
+      "title": "Daily journal",
+      "body": "Date:\nMood:\n\nThree things that went well:\n1.\n2.\n3.\n\nOne thing to do better tomorrow:\n",
+      "sortOrder": 1
+    },
+    {
+      "id": "tpl_meeting_notes",
+      "kind": "template",
+      "title": "Meeting notes",
+      "body": "Meeting:\nDate:\nAttendees:\n\nAgenda:\n-\n\nDecisions:\n-\n\nAction items:\n-\n",
+      "sortOrder": 2
+    },
+    {
+      "id": "tpl_weekly_plan",
+      "kind": "template",
+      "title": "Weekly plan",
+      "body": "Top 3 goals this week:\n1.\n2.\n3.\n\nMon:\nTue:\nWed:\nThu:\nFri:\nWeekend:\n",
+      "sortOrder": 3
+    },
+    {
+      "id": "tpl_gratitude_log",
+      "kind": "template",
+      "title": "Gratitude log",
+      "body": "Today I am grateful for:\n1.\n2.\n3.\n\nA small win:\n",
+      "sortOrder": 4
+    },
+    {
+      "id": "tpl_book_notes",
+      "kind": "template",
+      "title": "Book notes",
+      "body": "Title:\nAuthor:\nStarted / finished:\n\nKey ideas:\n-\n\nFavorite quotes:\n-\n\nHow I will use this:\n",
+      "sortOrder": 5
+    },
+    {
+      "id": "tpl_project_brief",
+      "kind": "template",
+      "title": "Project brief",
+      "body": "Goal:\n\nWhy it matters:\n\nDeadline:\n\nNext three steps:\n1.\n2.\n3.\n\nRisks:\n-\n",
+      "sortOrder": 6
+    },
+    {
+      "id": "chk_grocery",
+      "kind": "checklist",
+      "title": "Grocery list",
+      "items": ["Fruit", "Vegetables", "Milk or alternative", "Bread", "Eggs", "Rice or pasta", "Snacks"],
+      "sortOrder": 10
+    },
+    {
+      "id": "chk_packing",
+      "kind": "checklist",
+      "title": "Packing list",
+      "items": ["Phone charger", "Toiletries", "Clothes for each day", "Medication", "Wallet and ID", "Headphones", "Water bottle"],
+      "sortOrder": 11
+    },
+    {
+      "id": "chk_morning_routine",
+      "kind": "checklist",
+      "title": "Morning routine",
+      "items": ["Drink a glass of water", "Stretch for five minutes", "Plan the top three tasks", "Healthy breakfast", "Check the calendar"],
+      "sortOrder": 12
+    },
+    {
+      "id": "chk_weekly_cleaning",
+      "kind": "checklist",
+      "title": "Weekly cleaning",
+      "items": ["Change bed sheets", "Vacuum or sweep floors", "Clean the bathroom", "Wipe kitchen surfaces", "Take out the trash", "Do the laundry"],
+      "sortOrder": 13
+    },
+    {
+      "id": "chk_trip_prep",
+      "kind": "checklist",
+      "title": "Before a trip",
+      "items": ["Confirm bookings", "Download offline maps", "Check the weather", "Notify the bank", "Charge power banks", "Lock up and switch off appliances"],
+      "sortOrder": 14
+    },
+    {
+      "id": "chk_study_session",
+      "kind": "checklist",
+      "title": "Study session",
+      "items": ["Pick one topic", "Silence notifications", "Study for 25 minutes", "Take a 5 minute break", "Write a short summary", "Plan the next session"],
+      "sortOrder": 15
+    },
+    {
+      "id": "chk_event_planning",
+      "kind": "checklist",
+      "title": "Plan an event",
+      "items": ["Choose a date", "Make the guest list", "Book the venue", "Send invitations", "Plan food and drinks", "Prepare a playlist"],
+      "sortOrder": 16
+    },
+    {
+      "id": "theme_forest",
+      "kind": "theme_pack",
+      "title": "Forest",
+      "body": "Calm greens and earthy tones.",
+      "items": ["#DDF4D2", "#D3F1EC", "#E6EFC9", "#CFE8D5", "#F1E9D2", "#E3D5C3", "#C8DDD6"],
+      "sortOrder": 20
+    },
+    {
+      "id": "theme_sunset",
+      "kind": "theme_pack",
+      "title": "Sunset",
+      "body": "Warm corals, ambers and soft purples.",
+      "items": ["#FDE2E0", "#FFE9C7", "#FFD9B8", "#F8D3E0", "#EAD8F5", "#FFF1BF", "#F5C9C0"],
+      "sortOrder": 21
+    }
+  ]
+}
