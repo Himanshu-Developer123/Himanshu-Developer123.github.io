@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "title": "Premium",
+  "headline": "Unlock all premium features",
+  "benefits": [
+    "No ads, ever",
+    "Fountain pen & brush, stickers, washi tape, paper styles and PDF export",
+    "Backup to your Google Drive",
+    "Extra note color packs",
+    "On-device summarize, proofread and rewrite"
+  ],
+  "ctaText": null,
+  "finePrint": "Subscriptions renew automatically until cancelled in Google Play. Lifetime is a one-time purchase.",
+  "bgTop": "#2E8B45",
+  "bgBottom": "#15592B",
+  "accent": "#FF7A00",
+  "accentDark": "#E85D04",
+  "highlight": "#FFC21A",
+  "decoration": "❄",
+  "plans": ["monthly", "yearly", "lifetime"],
+  "defaultPlan": "yearly",
+  "promo": {
+    "enabled": true,
+    "percent": 65,
+    "title": "Christmas Sale",
+    "limitedText": "Limited Time",
+    "dateRange": "15/12 - 28/12",
+    "startsAt": "2026-12-15",
+    "endsAt": "2026-12-28"
+  }
+}
