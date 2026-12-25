@@ -20,7 +20,7 @@
   "plans": ["monthly", "yearly", "lifetime"],
   "defaultPlan": "yearly",
   "promo": {
-    "enabled": true,
+    "enabled": false,
     "percent": 65,
     "title": "Christmas Sale",
     "limitedText": "Limited Time",
